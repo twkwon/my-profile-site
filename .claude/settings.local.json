@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m http.server 8000)",
+      "Bash(Start-Sleep -Milliseconds 2000)",
+      "Bash(start \"http://localhost:8000\")",
+      "PowerShell(Start-Sleep -Milliseconds 1500; start \"http://localhost:8000\")",
+      "PowerShell(start msedge \"http://localhost:8000\")"
+    ]
+  }
+}
